@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "skills": {
+    "sonoscli": {
+      "version": "1.0.0",
+      "installedAt": 1774968542373
+    },
+    "ontology": {
+      "version": "1.0.4",
+      "installedAt": 1774969742983
+    },
+    "self-improving-agent": {
+      "version": "3.0.10",
+      "installedAt": 1774971961709
+    },
+    "git-essentials": {
+      "version": "1.0.0",
+      "installedAt": 1774972320919
+    }
+  }
+}
